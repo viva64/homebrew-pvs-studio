@@ -4,8 +4,8 @@ class PvsJsBeta < AbstractPvsJs
   depends_on "pvs-studio-beta"
   depends_on "node@24"
   on_arm do
-    url "https://files.pvs-studio.com/beta/pvs-js-8.01.343-macos.zip"
-    version "8.01.343"
-    sha256 "6a26d71e398266df34dfc607fab36205e4f46f2293d48e854be0540dac6443ee"
+    url "https://files.pvs-studio.com/beta/pvs-js-8.01.345-macos.zip"
+    version "8.01.345"
+    sha256 "2d5f6a13c6070f95add4d6361fc11e39adf569a2e9afb02454361080e1ad18d5"
   end
 end
