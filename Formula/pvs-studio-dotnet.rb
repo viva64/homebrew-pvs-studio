@@ -3,13 +3,13 @@ require File.expand_path("../../Abstract/abstract-pvs-studio-dotnet", __FILE__)
 class PvsStudioDotnet < AbstractPvsStudioDotnet
 depends_on "pvs-studio"
 on_intel do
-url "https://files.pvs-studio.com/pvs-studio-dotnet-8.01.113042.2680-macos-x86_64.zip"
-    version "8.01.113042.2680"
-    sha256 "adc00e2979f52909e35a65f52b2118b05861702f05ad272829fc7f4a5a291ef9"
+url "https://files.pvs-studio.com/pvs-studio-dotnet-8.02.113364.2681-macos-x86_64.zip"
+    version "8.02.113364.2681"
+    sha256 "ac47c17896d657c1cf0d9d3240630b40c9d73b76d569c0457ae25315b80fe105"
   end
   on_arm do
-    url "https://files.pvs-studio.com/pvs-studio-dotnet-8.01.113042.2680-macos-arm64.zip"
-    version "8.01.113042.2680"
-    sha256 "6bc71565de163da465af18b0b789f3249111bddc4389a7a92fadd051e792e221"
+    url "https://files.pvs-studio.com/pvs-studio-dotnet-8.02.113364.2681-macos-arm64.zip"
+    version "8.02.113364.2681"
+    sha256 "09e2d3be2e06abcf4523ce6461a9af8415acb368a141778bd4faf5a77168a97f"
   end
 end
