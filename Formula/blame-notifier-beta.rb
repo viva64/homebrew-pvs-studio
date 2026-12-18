@@ -3,13 +3,13 @@ require File.expand_path("../../Abstract/abstract-blame-notifier", __FILE__)
 class BlameNotifierBeta < AbstractBlameNotifier
   depends_on "pvs-studio-beta"
   on_intel do
-    url "https://files.pvs-studio.com/beta/blame-notifier-8.02.113606.533-macos-x86_64.zip"
-    version "8.02.113606.533"
-    sha256 "49663640726f75e4a5bd71ef2a702a2d8e1e44e072d78be01bf2264ddca7c197"
+    url "https://files.pvs-studio.com/beta/blame-notifier-8.02.113758.536-macos-x86_64.zip"
+    version "8.02.113758.536"
+    sha256 "fd88b00212cddb237ec232ab7e552f5c48ba276219a4de5e9652024357d8b3b1"
   end
   on_arm do
-    url "https://files.pvs-studio.com/beta/blame-notifier-8.02.113606.533-macos-arm64.zip"
-    version "8.02.113606.533"
-    sha256 "61f27bc94721990191dbdb406594447290423d409d7ea9b086bcd3f00db3d71f"
+    url "https://files.pvs-studio.com/beta/blame-notifier-8.02.113758.536-macos-arm64.zip"
+    version "8.02.113758.536"
+    sha256 "8d22826ce7b8e37507c80bae53c160f6aa9365631075e1cad8418b9fe63b3fa5"
   end
 end
