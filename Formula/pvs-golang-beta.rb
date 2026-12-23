@@ -3,8 +3,8 @@ require File.expand_path("../../Abstract/abstract-pvs-golang", __FILE__)
 class PvsGolangBeta < AbstractPvsGolang
   depends_on "pvs-studio-beta"
   on_arm do
-    url "https://files.pvs-studio.com/beta/pvs-golang-8.02.350-macos.zip"
-    version "8.02.350"
-    sha256 "af0def810c82ffeed6bb1ff3cd97b1c024947cd69b631c3a47011dba1d0c24d5"
+    url "https://files.pvs-studio.com/beta/pvs-golang-8.02.352-macos.zip"
+    version "8.02.352"
+    sha256 "1ecb9f04c64a900ccbe3904d986b3e00c62d6c3824803f0a2a93f07c8ff3fd48"
   end
 end
