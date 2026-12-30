@@ -2,13 +2,13 @@ require File.expand_path("../../Abstract/abstract-pvs-studio", __FILE__)
 
 class PvsStudioBeta < AbstractPvsStudio
   on_intel do
-    url "https://files.pvs-studio.com/beta/pvs-studio-8.02.114041.918-macos-x86_64.zip"
-    version "8.02.114041.918"
-    sha256 "5bd6f3dbe7404ab939aa8bff3e78b70517a7fb74bab907e611be36384159747d"
+    url "https://files.pvs-studio.com/beta/pvs-studio-8.02.114062.556-macos-x86_64.zip"
+    version "8.02.114062.556"
+    sha256 "aa2aebaa168910c7b43972483584d34abb88dbe5d1736060df53eeca9bbf4dae"
   end
   on_arm do
-    url "https://files.pvs-studio.com/beta/pvs-studio-8.02.114041.918-macos-arm64.zip"
-    version "8.02.114041.918"
-    sha256 "70435a389052da4e4ed92e5d87d4e0b67504b5c62d59dc8b33f94c33e0dde1e2"
+    url "https://files.pvs-studio.com/beta/pvs-studio-8.02.114062.556-macos-arm64.zip"
+    version "8.02.114062.556"
+    sha256 "1bd4c91bce179d6d2834caeb106caad4ed51f9bfe5416870019bd4953ee5b930"
   end
 end
